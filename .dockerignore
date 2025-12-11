@@ -1,0 +1,9 @@
+.git/
+.gitignore
+*.md
+docker-compose.yml
+Dockerfile
+.dockerignore
+.env
+.env.example
+
